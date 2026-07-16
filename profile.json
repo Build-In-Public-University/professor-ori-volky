@@ -1,0 +1,83 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "volky",
+  "slug": "volky",
+  "repo": "professor-ori-volky",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 355,
+  "active_days": 36,
+  "first_seen": "2025-02-27T16:56:07.139000+00:00",
+  "last_seen": "2025-10-24T14:55:06.277000+00:00",
+  "top_channels": [
+    {
+      "channel": "ori-infrastructure-mvp",
+      "messages": 251
+    },
+    {
+      "channel": "dev",
+      "messages": 40
+    },
+    {
+      "channel": "general",
+      "messages": 17
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 14
+    },
+    {
+      "channel": "random",
+      "messages": 14
+    },
+    {
+      "channel": "kattt-log",
+      "messages": 7
+    },
+    {
+      "channel": "myk-log",
+      "messages": 3
+    },
+    {
+      "channel": "metasyns-log",
+      "messages": 3
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Defender",
+      "count": 56
+    },
+    {
+      "handle": "Emergent",
+      "count": 22
+    },
+    {
+      "handle": "tessus",
+      "count": 3
+    },
+    {
+      "handle": "Kattt",
+      "count": 2
+    },
+    {
+      "handle": "Metasyn",
+      "count": 2
+    },
+    {
+      "handle": "Suntzoogway",
+      "count": 2
+    },
+    {
+      "handle": "Joshua (aka Workflow)",
+      "count": 1
+    },
+    {
+      "handle": "unknown_user_08a397a44c",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/volky?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.522349+00:00"
+}
